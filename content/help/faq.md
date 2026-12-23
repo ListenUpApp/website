@@ -37,7 +37,7 @@ Everything lives under the `LISTENUP_HOME` data directory. For a clean, consiste
 
 ## Can I migrate from Audiobookshelf?
 
-Yes — listening progress and play history import from an Audiobookshelf backup via **Administration → Import**. See [Importing from Audiobookshelf](/server/backups/#importing-from-audiobookshelf).
+Yes. ListenUp scans the same folders, and imports each person's listening progress and history from an Audiobookshelf backup. See [Moving from Audiobookshelf](/getting-started/audiobookshelf/).
 
 ## Does ListenUp modify my audio files?
 

@@ -9,10 +9,7 @@ lede = "Get the ListenUp beta on Android, connect to your server, and sign in."
 
 ## Get the beta
 
-ListenUp for Android ships through the **Google Play internal track** during the beta. Public opt-in links are being set up — check the [GitHub Releases page](https://github.com/ListenUpApp/ListenUp/releases) for the current one.
-
-> [!NOTE]
-> Beta builds update through the internal track, not the public Play Store listing. You'll get new versions there until ListenUp is ready for a public release.
+Install ListenUp from [Google Play](https://play.google.com/store/apps/details?id=com.calypsan.listenup.client). The [GitHub Releases page](https://github.com/ListenUpApp/ListenUp/releases) has the same app as an APK, if you'd rather install it yourself.
 
 ## Connect to your server {#connect}
 
@@ -39,4 +36,5 @@ Three ways to get into a server, depending on your situation:
 ## Next steps
 
 - **[Downloads & storage](/apps/downloads-and-storage/)**: how offline listening and on-device storage work.
+- **[Siri & assistants](/apps/assistants/)**: play a book or set a sleep timer by asking.
 - **[Installation](/getting-started/installation/)**: setting up the server itself.

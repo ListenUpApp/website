@@ -43,4 +43,5 @@ Three ways to get into a server, depending on your situation:
 ## Next steps
 
 - **[Downloads & storage](/apps/downloads-and-storage/)**: how offline listening and on-device storage work.
+- **[Siri & assistants](/apps/assistants/)**: play a book or set a sleep timer by asking.
 - **[Installation](/getting-started/installation/)**: setting up the server itself.

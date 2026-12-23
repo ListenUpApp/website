@@ -62,10 +62,26 @@ Traefik streams responses without buffering by default, so a standard `Host`-rul
 
 Behind a proxy, every request reaches ListenUp from the proxy's address. The server limits sign-in attempts per address, so without help it sees all your users as one visitor, and one person's failed sign-ins can lock everyone out for a minute.
 
-Set `LISTENUP_TRUST_PROXY=true` and the server reads the real address from the `X-Forwarded-For` header your proxy adds.
+Your proxy adds the real address in the `X-Forwarded-For` header. ListenUp believes that header only when it comes from a proxy it trusts.
+
+- **Proxy or tunnel on the same host, reaching ListenUp at `127.0.0.1`:** nothing to set. The server's own host is trusted by default. This is the usual case with host networking.
+- **Proxy in another container, or on another machine:** list its address in `LISTENUP_TRUSTED_PROXIES`. The same goes for a ListenUp container on bridge networking, which sees even a proxy on its own host arrive from Docker's gateway address.
+
+The setting takes addresses and ranges, separated by commas. It replaces the default, so keep the first two entries if something on the host itself also forwards to ListenUp:
+
+```bash
+LISTENUP_TRUSTED_PROXIES=127.0.0.1/32,::1/128,172.18.0.0/16
+```
+
+To find the range a Docker network uses, run `docker network inspect <network>` and look for `Subnet`.
 
 > [!WARNING]
-> Turn this on **only** when the server can't be reached except through the proxy. If it can, anyone can send that header themselves and dodge the limits.
+> List only your proxies, never a range your listeners connect from. Anyone at a trusted address can claim to be someone else and dodge the limits.
+
+An entry that isn't an address or a range stops the server at startup, and the error names it.
+
+> [!NOTE]
+> **Upgrading from v0.9.17 or earlier?** `LISTENUP_TRUST_PROXY` no longer does anything. The server ignores it and logs a warning. Replace it with `LISTENUP_TRUSTED_PROXIES`, or just remove it if your proxy is on the same host.
 
 ## Set the Remote URL
 

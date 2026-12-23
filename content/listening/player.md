@@ -70,6 +70,22 @@ While a timed sleep is running you can add 5, 10 or 15 minutes from the same she
 
 Settings has a **Default timer**, which is where the Custom stepper starts.
 
+### Bedtime
+
+If you fall asleep to a book most nights, let the timer start itself. Turn on **Bedtime** under **Sleep timer** in Settings and choose:
+
+- **Starts** and **Ends:** your sleep hours. They begin as 10 PM to 7 AM.
+- **Sleep after:** how long the timer runs, with the same choices as above. It begins as 30 minutes.
+
+During those hours, pressing play starts the timer. If you're already listening when Bedtime begins, it starts then.
+
+Staying up? Cancel the timer and Bedtime leaves you alone on that device until tomorrow. A timer you set yourself always wins.
+
+Your hours sync to your other devices, and each device goes by its own clock.
+
+> [!IMPORTANT]
+> Bedtime needs **v0.9.21 or later on the server** as well as in the app. If the switch turns itself back off, [update the server](/server/updating/).
+
 ## Volume boost
 
 Some recordings are simply quiet. **Volume boost**, in the More menu, raises one book by **+3, +6, +9 or +12 dB**. Like speed, it applies to that book only, and Settings has a **Default volume boost** for new books.
@@ -78,6 +94,12 @@ ListenUp also evens out loudness between books on its own, so you shouldn't have
 
 > [!NOTE]
 > In a browser, boost depends on the browser allowing it. When it can't, the boost panel says so.
+
+## Turning the volume to zero
+
+On Android and iOS, turning the volume all the way down **pauses the book** after two seconds, so you don't lose your place to silence. Turning it back up doesn't start the book again; press play when you're ready.
+
+If you press play with the volume already at zero, the book plays silently.
 
 ## Chapters and parts
 
@@ -121,4 +143,4 @@ If a book shipped with documents, such as a map or a PDF of illustrations, they'
 
 ## Which settings follow you
 
-Default speed, default volume boost, the skip intervals and the default sleep timer are saved to your account and apply on every device. Auto-rewind, haptics and the Wi-Fi-only download setting are kept on each device separately.
+Default speed, default volume boost, the skip intervals, the default sleep timer and Bedtime are saved to your account and apply on every device. Auto-rewind, haptics and the Wi-Fi-only download setting are kept on each device separately.

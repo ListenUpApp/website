@@ -11,7 +11,7 @@ lede = "ListenUp plays your files as they are whenever it can. It converts audio
 
 Each client tells the server which audio formats it can decode. If a book's audio is on that list, the server sends the original file untouched. If it isn't, the server converts the audio as it plays.
 
-In practice this is about **browsers**. The phone apps play nearly everything natively, while a browser may refuse formats such as xHE-AAC. See [Web](/apps/web/).
+In practice this is mostly about **browsers**. The phone apps play nearly everything natively, while a browser may refuse formats such as xHE-AAC. See [Web](/apps/web/). A phone asks for a converted copy too, if it turns out it can't decode a book after all.
 
 A converted book is sent as an HLS stream of AAC audio at 64 kbps, with the original channel layout. Your files are never changed; the converted audio lives in a cache the server manages.
 
@@ -19,7 +19,7 @@ A converted book is sent as an HLS stream of AAC audio at 64 kbps, with the orig
 
 FFmpeg ships inside the server image, so transcoding works out of the box.
 
-If FFmpeg is missing or can't encode (for example, in a build of your own), the server still starts. It serves the original files and tells the client that conversion isn't available.
+If FFmpeg is missing or can't encode (for example, in a build of your own), the server still starts. It serves the original files and tells the client that conversion isn't available. A listener whose device can't play the book is told so, and told to try another device or ask whoever runs the server.
 
 ## What it costs
 
@@ -41,4 +41,4 @@ If FFmpeg is missing or can't encode (for example, in a build of your own), the 
 
 ## Turning it off
 
-Set `LISTENUP_TRANSCODE_CACHE_BYTES=0`. Every book is then sent as its original file, and a browser that can't decode a book won't be able to play it.
+Set `LISTENUP_TRANSCODE_CACHE_BYTES=0`. Every book is then sent as its original file, and a device that can't decode a book won't be able to play it.

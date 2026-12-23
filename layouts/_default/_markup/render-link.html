@@ -4,4 +4,4 @@
        flow through this hook. */ -}}
 {{- $u := .Destination -}}
 {{- if hasPrefix $u "/" }}{{ $u = $u | relURL }}{{ end -}}
-<a class="tlink" href="{{ $u | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
+<a class="tlink" href="{{ $u | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>{{- /* no trailing newline: it would render as a space before punctuation */ -}}

@@ -156,5 +156,6 @@ With the server running and the app connected, the Server Setup guides cover the
 - **[Reverse proxy & HTTPS](/server/reverse-proxy/)**: remote-access options — VPN first, proxy at your own risk.
 - **[Updating](/server/updating/)**: pull a new image and restart.
 - **[Transcoding](/server/transcoding/)**: what the server converts for browsers, and how to tune it.
-- **[Backups](/server/backups/)**: snapshots, restore, and migrating from Audiobookshelf.
+- **[Backups](/server/backups/)**: snapshots and restore.
+- **[Moving from Audiobookshelf](/getting-started/audiobookshelf/)**: bring your progress and history across.
 - **[Logs & health](/server/logs/)**: where to look when something goes wrong.

@@ -1,7 +1,7 @@
 +++
 title = "Backups"
 weight = 40
-description = "Snapshots, restore, and migrating from Audiobookshelf, all from the app."
+description = "Take a snapshot of your server and restore it, all from the app."
 [params]
 eyebrow = "Server Setup"
 lede = "Everything ListenUp knows lives in one place, so backing up is mostly a matter of keeping a copy of it, plus in-app snapshots for a clean, consistent archive."
@@ -43,16 +43,4 @@ Restore from the app, either from a snapshot already on the server, or from a `.
 
 ## Importing from Audiobookshelf
 
-Moving from Audiobookshelf? ListenUp can bring your **listening progress and play history** across.
-
-Two prerequisites: your books must already be scanned into ListenUp's library (the importer matches against what's there: by ASIN, ISBN, file path, or title), and your users must already exist, since you map each Audiobookshelf user to a ListenUp account.
-
-From the app:
-
-1. Open **Administration → Import** and upload your Audiobookshelf backup (`.audiobookshelf`).
-2. ListenUp **analyzes** it and matches books, sorting them into confident matches, ambiguous ones, and items it couldn't place.
-3. **Review** the matches and **map** each Audiobookshelf user to a ListenUp account.
-4. **Apply**: progress and play sessions are written in.
-
-> [!NOTE]
-> Import covers listening progress and play sessions. It doesn't bring over bookmarks, collections, or cover art, and it only touches books already in your library. It's safe to re-run if you need to.
+ListenUp can read an Audiobookshelf backup and bring your **listening progress and history** across. [Moving from Audiobookshelf](/getting-started/audiobookshelf/) covers the whole move, step by step.

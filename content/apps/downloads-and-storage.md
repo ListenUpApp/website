@@ -21,6 +21,14 @@ If you delete a download and then play the book again, ListenUp takes the hint: 
 > [!TIP]
 > Heading somewhere without a connection? Download what you want to hear first. Anything already on your device plays fully offline.
 
+## While a book downloads
+
+Downloads carry on when you leave the app or lock your phone. If the connection drops, the download waits and then **resumes where it stopped**, rather than starting over.
+
+You can pause, resume or cancel a download from the book's page. On Android, the download notification can do the same.
+
+Asked for several books? They queue, and each says that it's waiting its turn.
+
 ## Wi-Fi only
 
 Downloads wait for Wi-Fi by default, and a waiting book says so. To allow downloads on mobile data, turn off **Download on Wi-Fi only** in Settings.

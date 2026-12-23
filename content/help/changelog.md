@@ -10,7 +10,56 @@ lede = "What's shipped in each ListenUp release."
 > [!NOTE]
 > ListenUp is in **beta**; releases move quickly and this page tracks the headline changes. The [GitHub Releases page](https://github.com/ListenUpApp/ListenUp/releases) is the canonical record.
 
-## v0.9.14 — current
+## v0.9.21 — current
+
+*21 December 2026.*
+
+> [!IMPORTANT]
+> Update your server along with the apps. Bedtime and reading orders need v0.9.21 on both.
+
+- **Reading orders.** Give a series more than one order to read it in, choose which one its page follows, and see what's **Up next** on Home and on a book's page.
+- **Bedtime.** Set your sleep hours and the [sleep timer starts itself](/listening/player/#bedtime).
+- **Zero volume pauses.** Turning the volume all the way down on a phone [pauses the book](/listening/player/#turning-the-volume-to-zero).
+- **Assistants on Android.** Assistants like Gemini can play your books and answer questions about your library, once you allow it in Settings. It's off by default.
+- **Time zone for stats.** Choose where your day starts for streaks and listening stats.
+- **Hardcover** stays connected when the server's secret changes, and says so if the connection breaks.
+- **Your place is safer.** A crash just after pressing Play no longer moves the book backwards, and picking a book up again keeps newer progress from another device.
+- **In the car.** Android Auto and CarPlay know you're signed in before you've opened the app.
+
+## v0.9.18 – v0.9.20
+
+*6 – 11 December 2026.*
+
+> [!WARNING]
+> **Running behind a reverse proxy?** `LISTENUP_TRUST_PROXY` stopped working in v0.9.18. See [Tell the server it's behind a proxy](/server/reverse-proxy/#trust-proxy).
+
+- **Sign-in limits behind a proxy** count each visitor separately, and can't be dodged with a forged header.
+- **xHE-AAC on iPhone.** Books in this format start where you left them, and the app plays a converted copy when iOS won't decode the original.
+- **Your place in the book.** Your own avatar marks your chapter on a book's page, as everyone else's does.
+- **Chapter editor.** Named part cards such as "Part I: Wind" are recognised and suggested as parts.
+- **Finished books stay finished.** Opening the app moves on to the book you're partway through.
+
+## v0.9.16 – v0.9.17
+
+*30 November – 5 December 2026.*
+
+- **iOS 27.3.** Opening a book's page no longer crashes the app.
+- **Downloads survive a rescan.** A downloaded book keeps playing from your device after the server rescans it.
+- **Local network access.** Home says when this permission is off, and offers the fix.
+
+## v0.9.15
+
+*25 November 2026.* A large reliability release.
+
+- **Background downloads.** [Downloads carry on](/apps/downloads-and-storage/#while-a-book-downloads) when you leave the app and resume where they stopped, with a notification on Android.
+- **Clear playback errors.** A book that can't start says why and offers a way forward, instead of spinning.
+- **Transcoding** works again in the official image.
+- **Safer scans.** A scan never removes a book it merely failed to read, and a matched ASIN survives the next scan.
+- **Restores reach every device.** After a server restore, each app takes the restored library and drops what's no longer there.
+- **Activity** shows who is listening now.
+- **Accessibility.** Screen readers get proper headings, named buttons and announced search results on every platform.
+
+## v0.9.14
 
 *17 November 2026.* **Android 11 and 12.** ListenUp now runs on Android 11 and later, which covers the dedicated audio players that ship older Android and rarely update.
 

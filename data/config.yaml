@@ -49,10 +49,11 @@ groups:
         type: text
         example: "jdbc:sqlite:/fast-disk/listenup.db"
         purpose: "Moves only the database. Leave unset and it lives at listenup.db inside LISTENUP_HOME."
-      - name: LISTENUP_TRUST_PROXY
-        default: "false"
-        type: bool
-        purpose: "Trust the X-Forwarded-For header, so sign-in rate limits count each real visitor instead of the proxy. Turn on only behind a reverse proxy you control, with the server not reachable directly."
+      - name: LISTENUP_TRUSTED_PROXIES
+        default: "127.0.0.1/32,::1/128"
+        type: text
+        example: "127.0.0.1/32,::1/128,172.18.0.0/16"
+        purpose: "Reverse proxies whose X-Forwarded-For header is believed, so sign-in limits count each real visitor instead of the proxy. Comma-separated addresses and CIDR ranges. A proxy on the same host is trusted by default; one in another container or on another machine needs adding."
       - name: LISTENUP_WEB_ROOT
         default: "/app/web"
         type: path
@@ -73,6 +74,11 @@ groups:
         type: secret
         generated: true
         purpose: "HMAC-SHA-256 pepper for refresh tokens, at least 32 bytes. Rotating it invalidates all stored hashes, forcing every user to re-authenticate."
+      - name: LISTENUP_HARDCOVER_TOKEN_KEY
+        default: generated
+        type: secret
+        generated: true
+        purpose: "Encrypts members' saved Hardcover connections, at least 32 bytes. Changing it means everyone has to reconnect Hardcover."
 
   - id: registration
     title: Registration

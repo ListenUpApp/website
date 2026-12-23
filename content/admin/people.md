@@ -25,8 +25,9 @@ Permissions decide what a **member** may change. Owners and admins always have a
 | --- | --- | --- |
 | **Edit metadata** | Fix titles, covers, chapters and matches, and edit people, series, genres, tags and moods | On |
 | **Curate library** | Merge, unmerge and delete people, series, genres, tags and moods | Off |
+| **Make reading orders** | Make [reading orders](/library/reading-orders/) for a series, and change their own | On |
 
-Rather than setting each one, pick a **preset**: **Listener** (changes nothing), **Contributor** (the default: edits, but doesn't merge or delete), or **Librarian** (both). **Custom** is whatever you set by hand.
+Rather than setting each one, pick a **preset**: **Listener** (changes nothing), **Contributor** (the default: edits and makes reading orders, but doesn't merge or delete), or **Librarian** (everything). **Custom** is whatever you set by hand.
 
 Set them per person: open **Administration**, choose the person, then **Role and permissions**.
 

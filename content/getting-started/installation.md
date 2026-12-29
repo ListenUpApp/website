@@ -2,6 +2,7 @@
 title = "Installation"
 weight = 10
 description = "Run the ListenUp server with Docker, then finish setup from the app or an HTTPS browser session."
+aliases = ["/setup/"]   # short address the apps show; keep it working
 [params]
 eyebrow = "Getting Started"
 lede = "Stand up your own ListenUp server with Docker: one container, one data volume, and your audiobooks. Then finish setup from the app."

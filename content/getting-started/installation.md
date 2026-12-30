@@ -18,7 +18,7 @@ ListenUp's server is a small native binary, so it's happy on modest hardware.
 - **CPU & OS**: a 64-bit **x86 (amd64)** Linux host with Docker. The server currently ships as a native `linux/amd64` image; arm64 isn't supported yet.
 - **Memory**: light. There's no JVM, so a small VPS, a NAS, or a spare home server is plenty.
 - **Storage**: room for your audiobooks, plus a little for ListenUp's own data directory (the database and cached cover art). If people will listen in a browser, allow up to 10 GB more for [transcoded audio](/server/transcoding/).
-- **Apps**: iOS 26 or later, Android 11 or later, or any current browser.
+- **Apps**: iOS 26 or later, Android 11 or later (Android TV included), tvOS 26 or later, or any current browser.
 
 > [!TIP]
 > **Already running a media server?** ListenUp sits comfortably alongside Plex, Jellyfin or *arr stacks. Give it its own port (default `8080`) and point it at a read-only mount of your audiobook folder.

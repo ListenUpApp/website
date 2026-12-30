@@ -9,7 +9,7 @@ lede = "Quick answers to the questions that come up most, with links to the full
 
 ## What platforms does ListenUp run on?
 
-Apps for iOS (iOS 26 or later) and Android (Android 11 or later), a [web client](/apps/web/) the server hosts itself, and CarPlay and Android Auto through the phone apps. All are in beta, and all talk to a server you host (a `linux/amd64` Docker image). See [Introduction](/getting-started/introduction/) and [Installation](/getting-started/installation/).
+Apps for iOS (iOS 26 or later), Android (Android 11 or later) and [the TV](/apps/tv/) (Android TV and Apple TV), a [web client](/apps/web/) the server hosts itself, and CarPlay and Android Auto through the phone apps. All are in beta, and all talk to a server you host (a `linux/amd64` Docker image). See [Introduction](/getting-started/introduction/) and [Installation](/getting-started/installation/).
 
 ## Where does my data live?
 
@@ -17,7 +17,7 @@ On your server and your devices — there's no cloud account. Your files and lis
 
 ## Does it work offline?
 
-Yes, offline-first. Playing a book downloads it in the background so it's ready with no connection, and changes sync back to your server the next time you reconnect. See [Downloads & storage](/apps/downloads-and-storage/).
+Yes, offline-first. Playing a book downloads it in the background so it's ready with no connection, and changes sync back to your server the next time you reconnect. The TV apps and the web client stream instead, so they need your server. See [Downloads & storage](/apps/downloads-and-storage/).
 
 ## What audio formats are supported?
 

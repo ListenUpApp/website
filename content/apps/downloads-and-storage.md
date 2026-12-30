@@ -10,7 +10,7 @@ lede = "Play a book with one tap. ListenUp downloads it in the background so it'
 Playing a book is as simple as tapping **Play**. Behind the scenes, ListenUp downloads and saves the file to your device, so the next time you open that book it starts instantly, and plays even with no connection.
 
 > [!NOTE]
-> This page describes the **phone apps**. The [web client](/apps/web/) streams instead — a browser cannot hold your library on the device, so there are no downloads to manage there.
+> This page describes the **phone apps**. The [web client](/apps/web/) and the [TV apps](/apps/tv/) stream instead, so there are no downloads to manage there.
 
 ## Downloading for offline
 
